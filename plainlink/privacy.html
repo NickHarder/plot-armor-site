@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Plainlink: privacy</title>
+    <style>
+      :root {
+        --ink: #0b6e4f;
+        --paper: #f5f1e8;
+        --text: #1f2430;
+        --line: #e4ded1;
+        color-scheme: light;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --ink: #7fd3b0;
+          --paper: #10201a;
+          --text: #e9e7e2;
+          --line: #2b4038;
+          color-scheme: dark;
+        }
+      }
+      body {
+        background: var(--paper);
+        color: var(--text);
+        font: 15px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif;
+        margin: 0 auto;
+        max-width: 640px;
+        padding: 24px 20px 40px;
+      }
+      h1 {
+        color: var(--ink);
+        font-size: 24px;
+      }
+      h2 {
+        border-top: 1px solid var(--line);
+        color: var(--ink);
+        font-size: 17px;
+        margin-top: 28px;
+        padding-top: 16px;
+      }
+      li {
+        margin-bottom: 8px;
+      }
+      a {
+        color: #3b6fd8;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- The hosted privacy policy the Chrome Web Store listing links to. Its facts are those of
+         docs/store/privacy-policy.md; change both together. The page loads nothing from the
+         network. -->
+    <main>
+      <h1>What Plainlink handles, keeps and sends</h1>
+      <p>In short: Plainlink sends nothing anywhere. It has no server, no account, no analytics and
+        no remote rules. Everything it does happens inside your browser, on your device.</p>
+
+      <h2>What it handles</h2>
+      <p>The address of each page you open, as it loads, so it can remove tracking parameters
+        (such as <code>utm_source</code> or <code>fbclid</code>) before the request leaves your
+        browser. It reads the links on a page, and nothing else on it, to skip redirect wrappers and
+        drop click beacons. Addresses are not kept.</p>
+
+      <h2>What it keeps, on your device only</h2>
+      <ul>
+        <li><strong>What was removed on each tab</strong> (the site and the parameter names, at most
+          the last 20), so the popup can show you. Kept in the browser's session storage until the
+          tab or the browser closes.</li>
+        <li><strong>Your choices:</strong> the sites you turned off, the parameters you keep on a
+          site, the parameters you added, whether cleaning is paused and whether the toolbar button
+          shows a count. Kept in the browser's local storage, not synced to any account, until you
+          change them or remove the extension.</li>
+        <li><strong>One number:</strong> how many links were cleaned since you installed it, shown in
+          the popup.</li>
+      </ul>
+      <p>A settings file you export is saved where you choose; Plainlink reads it again only if you
+        import it. A link or text you copy clean goes to your clipboard and nowhere else.</p>
+
+      <h2>What it sends</h2>
+      <p>Nothing. Plainlink makes no network requests of its own; every rule ships inside the
+        extension, and its build fails if its code holds any way to reach the network. Your data is
+        never transmitted, sold, or used for anything but cleaning your links.</p>
+
+      <h2>Why every site</h2>
+      <p>Chrome warns that the extension can "read and change all your data on all websites".
+        Tracking parameters and redirect wrappers turn up on links to any site, and no shorter list
+        of sites can know where a link leads. Plainlink uses that access only to clean addresses and
+        links, inside your browser. You can turn it off for any site from the popup.</p>
+
+      <h2>Contact</h2>
+      <p>Questions about this policy: use the developer contact on Plainlink's Chrome Web Store
+        page.</p>
+
+      <p><small>Last updated 17 December 2026.</small></p>
+    </main>
+  </body>
+</html>
