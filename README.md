@@ -15,7 +15,9 @@ by GitHub Pages at `https://nickharder.github.io/plot-armor-site/`:
 
 It also serves the privacy policy of Plainlink, a sibling extension, at `plainlink/privacy.html`:
 a copy of `store/privacy.html` from the private repository NickHarder/link-cleaner, placed by hand.
-Plot Armor's daily workflow adds only its own files and leaves this one alone.
+Likewise No Sale's at `no-sale/privacy.html`, a copy of `src/privacy.html` from the private
+repository NickHarder/no-sale. Plot Armor's daily workflow adds only its own files and leaves these
+alone.
 
-Everything else here (`support.html` and that copy aside) is not written by hand. The private code repository's daily workflow builds, signs and
+Everything else here (`support.html` and those copies aside) is not written by hand. The private code repository's daily workflow builds, signs and
 pushes both files with this repository's deploy key.

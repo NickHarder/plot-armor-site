@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>No Sale: privacy</title>
+    <style>
+      :root {
+        --ink: #a33b27;
+        --paper: #f5f1e8;
+        --text: #1f2430;
+        --line: #e4ded1;
+        color-scheme: light;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --ink: #f2b8a0;
+          --paper: #141a28;
+          --text: #e9e7e2;
+          --line: #2b3242;
+          color-scheme: dark;
+        }
+      }
+      body {
+        background: var(--paper);
+        color: var(--text);
+        font: 15px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif;
+        margin: 0 auto;
+        max-width: 640px;
+        padding: 24px 20px 40px;
+      }
+      h1 {
+        color: var(--ink);
+        font-size: 24px;
+      }
+      h2 {
+        border-top: 1px solid var(--line);
+        color: var(--ink);
+        font-size: 17px;
+        margin-top: 28px;
+        padding-top: 16px;
+      }
+      a {
+        color: var(--ink);
+      }
+    </style>
+  </head>
+  <body>
+    <!-- The hosted privacy policy the Chrome Web Store listing links to: a copy of src/privacy.html
+         in the private repository NickHarder/no-sale, placed by hand; change both together. The
+         page loads nothing from the network. -->
+    <main>
+      <h1>What No Sale keeps, reads and sends</h1>
+      <p>In short: No Sale sends nothing anywhere. Nothing leaves your browser.</p>
+
+      <h2>What No Sale keeps</h2>
+      <p>
+        In Chrome's local extension storage, on this computer only: whether the switch is on, when
+        it was last turned off, and three counts (pages changed, searches, and product pages opened
+        from a search). These are numbers, never addresses, products or prices.
+      </p>
+
+      <h2>What No Sale reads</h2>
+      <p>
+        It runs only on pages of www.amazon.com, www.walmart.com, www.target.com, www.bestbuy.com,
+        www.ebay.com and www.etsy.com. Its stylesheet hides the sale framing; its script reads the
+        words of the shop's badges to tell a “Deal” badge from a “Best seller” one, and asks only
+        whether a rule matched, the page's path and whether it was opened from a search.
+      </p>
+
+      <h2>What No Sale sends</h2>
+      <p>
+        Nothing. It makes no network requests, has no account, no analytics and no server, and
+        shares nothing with the shops or anyone else.
+      </p>
+
+      <h2>Removing your data</h2>
+      <p>Removing No Sale from Chrome deletes everything it kept.</p>
+
+      <h2>Contact</h2>
+      <p>
+        Questions about this policy, or a problem to report: the
+        <a href="https://nickharder.github.io/plot-armor-site/support.html#no-sale">support page</a>.
+      </p>
+      <p>Last updated 18 December 2026. Nothing leaves your browser.</p>
+    </main>
+  </body>
+</html>
