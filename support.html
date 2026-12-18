@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Report a problem: Plot Armor, Plainlink, No Sale</title>
+    <style>
+      :root {
+        --paper: #f5f1e8;
+        --text: #1f2430;
+        --muted: #6b6f7b;
+        --line: #e4ded1;
+        --plot-armor: #1d2a44;
+        --plainlink: #0b6e4f;
+        --no-sale: #a33b27;
+        color-scheme: light;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --paper: #141a28;
+          --text: #e9e7e2;
+          --muted: #a9adb8;
+          --line: #2e384d;
+          --plot-armor: #e6a54a;
+          --plainlink: #5fd3a6;
+          --no-sale: #f2b8a0;
+          color-scheme: dark;
+        }
+      }
+      body {
+        background: var(--paper);
+        color: var(--text);
+        font: 15px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif;
+        margin: 0 auto;
+        max-width: 640px;
+        padding: 24px 20px 40px;
+      }
+      h1 {
+        font-size: 24px;
+      }
+      h2 {
+        border-top: 1px solid var(--line);
+        font-size: 17px;
+        margin-top: 28px;
+        padding-top: 16px;
+      }
+      .lead,
+      .note {
+        color: var(--muted);
+      }
+      #plot-armor h2, #plot-armor a { color: var(--plot-armor); }
+      #plainlink h2, #plainlink a { color: var(--plainlink); }
+      #no-sale h2, #no-sale a { color: var(--no-sale); }
+      ul {
+        padding-left: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- One support page for the three extensions. Each link opens a GitHub issue page with a
+         title and questions filled in; nothing is sent unless the person submits it there. -->
+    <main>
+      <h1>Report a problem</h1>
+      <p class="lead">None of these extensions sends anything from your browser, so the only way
+        we hear about a problem is you telling us. Each link below opens a GitHub issue page with
+        a few questions filled in. You read and edit it, and nothing is sent until you submit it.
+        Please leave out anything personal, such as a page address you'd rather not share.</p>
+
+      <section id="plot-armor">
+        <h2>Plot Armor</h2>
+        <ul>
+          <li><a href="https://github.com/NickHarder/plot-armor-packs/issues/new?title=A%20spoiler%20got%20through&amp;body=Which%20title%20was%20it%20about%3F%0A%0AWhich%20name%20or%20words%20gave%20it%20away%3F%0A%0AOn%20which%20site%3F%0A">A spoiler got through</a></li>
+          <li><a href="https://github.com/NickHarder/plot-armor-packs/issues/new?title=Blurred%20by%20mistake&amp;body=Which%20term%20and%20pack%20does%20the%20blur%20name%3F%0A%0AWhat%20was%20the%20text%20about%2C%20if%20not%20the%20show%3F%0A%0AOn%20which%20site%3F%0A">Something was blurred by mistake</a></li>
+          <li><a href="https://github.com/NickHarder/plot-armor-packs/issues/new?title=Pack%20request%3A%20&amp;body=Please%20add%20a%20pack%20for%3A%20%0A%0AIs%20it%20a%20show%2C%20a%20film%2C%20a%20game%20or%20a%20book%3F%0A">Ask for a pack</a></li>
+          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BPlot%20Armor%5D%20&amp;body=What%20happened%3F%0A%0AWhat%20did%20you%20expect%3F%0A%0AWhich%20browser%20and%20Plot%20Armor%20version%3F%0A">Anything else</a></li>
+        </ul>
+        <p class="note">The popup's own report links fill in your blocked titles and the version for you.</p>
+      </section>
+
+      <section id="plainlink">
+        <h2>Plainlink</h2>
+        <ul>
+          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BPlainlink%5D%20A%20link%20broke&amp;body=On%20which%20site%3F%0A%0AWhich%20parameter%20did%20Plainlink%20remove%2C%20if%20you%20know%3F%0A%0AWhat%20went%20wrong%3F%0A%0APlainlink%20version%3A%20">A link broke after cleaning</a></li>
+          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BPlainlink%5D%20Tracking%20left%20in%20a%20link&amp;body=On%20which%20site%3F%0A%0AWhich%20parameter%20was%20left%3F%20(Just%20its%20name%2C%20not%20the%20whole%20link.)%0A%0APlainlink%20version%3A%20">Tracking was left in a link</a></li>
+          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BPlainlink%5D%20&amp;body=What%20happened%3F%0A%0AWhat%20did%20you%20expect%3F%0A%0APlainlink%20version%3A%20">Anything else</a></li>
+        </ul>
+        <p class="note">To keep a site working right away, turn Plainlink off for it from the popup.</p>
+      </section>
+
+      <section id="no-sale">
+        <h2>No Sale</h2>
+        <ul>
+          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BNo%20Sale%5D%20A%20discount%20still%20shows&amp;body=Which%20kind%20of%20Amazon%20page%3F%20(Product%2C%20search%2C%20Kindle%2C%20deals...)%0A%0AWhat%20still%20shows%3F%20(A%20%22was%22%20price%2C%20a%20percent%20saved%2C%20a%20badge...)%0A%0ANo%20Sale%20version%3A%20">A “was” price or saving still shows</a></li>
+          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BNo%20Sale%5D%20Something%20is%20missing&amp;body=Which%20kind%20of%20Amazon%20page%3F%0A%0AWhat%20is%20missing%20that%20should%20be%20there%3F%0A%0ANo%20Sale%20version%3A%20">Something on the page is missing</a></li>
+          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BNo%20Sale%5D%20&amp;body=What%20happened%3F%0A%0AWhat%20did%20you%20expect%3F%0A%0ANo%20Sale%20version%3A%20">Anything else</a></li>
+        </ul>
+        <p class="note">To see Amazon's page as sent, switch No Sale off from the popup; open tabs change at once.</p>
+      </section>
+
+      <h2>Privacy</h2>
+      <p>A GitHub issue is public, and needs a GitHub account to submit. Each extension's privacy
+        page is linked from its popup; Plot Armor's is also <a href="privacy.html">here</a>.</p>
+    </main>
+  </body>
+</html>

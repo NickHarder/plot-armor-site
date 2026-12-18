@@ -9,10 +9,13 @@ by GitHub Pages at `https://nickharder.github.io/plot-armor-site/`:
 - `daily.json`: the signed daily file the extension downloads once a day (trending titles and
   their packs). The extension refuses it unless its ECDSA P-256 signature checks out.
 - `privacy.html`: the privacy policy, the same page the extension carries.
+- `support.html`: "Report a problem" for Plot Armor, Plainlink and No Sale, one section each
+  (`#plot-armor`, `#plainlink`, `#no-sale`). Its links open prefilled GitHub issues here (Plot
+  Armor's spoiler reports go to plot-armor-packs). Written by hand, unlike the files above.
 
 It also serves the privacy policy of Plainlink, a sibling extension, at `plainlink/privacy.html`:
 a copy of `store/privacy.html` from the private repository NickHarder/link-cleaner, placed by hand.
 Plot Armor's daily workflow adds only its own files and leaves this one alone.
 
-Everything else here is not written by hand. The private code repository's daily workflow builds, signs and
+Everything else here (`support.html` and that copy aside) is not written by hand. The private code repository's daily workflow builds, signs and
 pushes both files with this repository's deploy key.
