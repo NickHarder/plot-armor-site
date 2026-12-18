@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <!-- A copy of src/privacy.html from the private repository NickHarder/stand-in, placed by hand. -->
+  <head>
+    <meta charset="utf-8" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Stand-In privacy</title>
+    <style>
+/* The welcome and privacy pages, in the extension family's tokens. */
+:root {
+  --ground: #f5f1e8;
+  --ink: #1f2430;
+  --muted: #666a76;
+  --hairline: #e4ded1;
+  --accent: #5b2a6e;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ground: #141a28;
+    --ink: #f5f1e8;
+    --muted: #a9adb8;
+    --hairline: #2a3142;
+    --accent: #c9a3e6;
+  }
+}
+body {
+  font:
+    16px / 1.6 system-ui,
+    sans-serif;
+  margin: 0;
+  color: var(--ink);
+  background: var(--ground);
+}
+main {
+  max-width: 38rem;
+  margin: 3rem auto;
+  padding: 0 1.5rem;
+}
+header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+header img {
+  width: 40px;
+  height: 40px;
+}
+h1 {
+  font-size: 1.5rem;
+  margin: 0;
+}
+h2 {
+  font-size: 1.1rem;
+  margin: 2rem 0 0.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--hairline);
+}
+.lead {
+  color: var(--muted);
+  font-size: 1.05rem;
+}
+strong {
+  color: var(--accent);
+}
+a {
+  color: var(--accent);
+}
+kbd {
+  font: inherit;
+  padding: 0 0.3rem;
+  border: 1px solid var(--hairline);
+  border-radius: 0.25rem;
+}
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Stand-In privacy</h1>
+      </header>
+      <p class="lead">Stand-In collects nothing and sends nothing. Last updated 18 December 2026.</p>
+
+      <h2>What it reads</h2>
+      <p>
+        Only text you paste into the message box on ChatGPT, Claude, Gemini, Copilot and Perplexity.
+        It reads the paste in your browser, before the chat site gets it, to find details to swap.
+        It runs on no other site.
+      </p>
+
+      <h2>What it keeps</h2>
+      <p>
+        In your browser's storage for this extension: your settings (the paste mode for each chat
+        site, which kinds of detail to change, and whether replies show the real details). While a
+        chat tab is open, that tab remembers which stand-in it gave each person, so the same person
+        keeps the same stand-in; this list lives in the tab's memory and is gone when the tab closes.
+        Removing the extension deletes everything.
+      </p>
+
+      <h2>What it sends</h2>
+      <p>
+        Nothing. Stand-In has no server and makes no network requests. The rules and the lists of
+        names and places it uses are part of the extension.
+      </p>
+
+      <h2>What the chat site gets</h2>
+      <p>
+        What you choose to paste: the changed text, or the original if you pick "Paste original".
+        If you turn on "Show the real names and details in replies", the real details are drawn
+        into the chat page on your screen, where the site's own scripts could read them; it is off
+        unless you turn it on.
+      </p>
+
+      <h2>Permissions</h2>
+      <p>
+        Chrome lists "Read and change your data on chatgpt.com, claude.ai, gemini.google.com,
+        copilot.microsoft.com and www.perplexity.ai". That is what lets Stand-In hold a paste and put
+        the changed text in. "Storage" keeps your settings.
+      </p>
+
+      <h2>Questions</h2>
+      <p>
+        <a href="../support.html#stand-in">Report a problem</a>.
+        Nothing leaves your browser.
+      </p>
+    </main>
+  </body>
+</html>
