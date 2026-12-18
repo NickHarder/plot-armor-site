@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Report a problem: Plot Armor, Plainlink, No Sale</title>
+    <title>Report a problem: Plot Armor, Plainlink, No Sale, Stand-In</title>
     <style>
       :root {
         --paper: #f5f1e8;
@@ -13,6 +13,7 @@
         --plot-armor: #1d2a44;
         --plainlink: #0b6e4f;
         --no-sale: #a33b27;
+        --stand-in: #5b2a6e;
         color-scheme: light;
       }
       @media (prefers-color-scheme: dark) {
@@ -24,6 +25,7 @@
           --plot-armor: #e6a54a;
           --plainlink: #5fd3a6;
           --no-sale: #f2b8a0;
+          --stand-in: #c9a3e6;
           color-scheme: dark;
         }
       }
@@ -51,13 +53,14 @@
       #plot-armor h2, #plot-armor a { color: var(--plot-armor); }
       #plainlink h2, #plainlink a { color: var(--plainlink); }
       #no-sale h2, #no-sale a { color: var(--no-sale); }
+      #stand-in h2, #stand-in a { color: var(--stand-in); }
       ul {
         padding-left: 20px;
       }
     </style>
   </head>
   <body>
-    <!-- One support page for the three extensions. Each link opens a GitHub issue page with a
+    <!-- One support page for the four extensions. Each link opens a GitHub issue page with a
          title and questions filled in; nothing is sent unless the person submits it there. -->
     <main>
       <h1>Report a problem</h1>
@@ -95,6 +98,17 @@
           <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BNo%20Sale%5D%20&amp;body=What%20happened%3F%0A%0AWhat%20did%20you%20expect%3F%0A%0ANo%20Sale%20version%3A%20">Anything else</a></li>
         </ul>
         <p class="note">To see a shop's page as sent, switch No Sale off from the popup; open tabs change at once.</p>
+      </section>
+
+      <section id="stand-in">
+        <h2>Stand-In</h2>
+        <ul>
+          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BStand-In%5D%20A%20detail%20was%20missed&amp;body=What%20kind%20of%20detail%20was%20missed%3F%20(A%20name%2C%20a%20town%2C%20an%20age...)%20Please%20describe%20it%2C%20don%27t%20paste%20the%20real%20one.%0A%0AOn%20which%20chat%3F%0A%0AStand-In%20version%3A%20">A personal detail was missed</a></li>
+          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BStand-In%5D%20Changed%20by%20mistake&amp;body=What%20was%20changed%20that%20shouldn%27t%20be%3F%20(A%20made-up%20example%20is%20fine.)%0A%0AOn%20which%20chat%3F%0A%0AStand-In%20version%3A%20">Something was changed by mistake</a></li>
+          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BStand-In%5D%20Paste%20did%20not%20go%20in&amp;body=On%20which%20chat%3F%0A%0AWhat%20happened%20when%20you%20pressed%20Enter%20in%20the%20panel%3F%0A%0AStand-In%20version%3A%20">The paste did not go in</a></li>
+          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BStand-In%5D%20&amp;body=What%20happened%3F%0A%0AWhat%20did%20you%20expect%3F%0A%0AStand-In%20version%3A%20">Anything else</a></li>
+        </ul>
+        <p class="note">Never paste the real details into an issue: it is public. To paste as copied right away, switch Stand-In off for that chat from the popup.</p>
       </section>
 
       <h2>Privacy</h2>
