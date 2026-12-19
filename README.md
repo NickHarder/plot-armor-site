@@ -14,8 +14,9 @@ by GitHub Pages at `https://nickharder.github.io/plot-armor-site/`:
   (`family/<name>.mp4`, a copy of each repository's `store/promo-video.mp4`) and its icon
   (`family/<name>.png`). Written by hand; the store links for the three still in review say
   "Coming soon to Chrome" until each is published.
-- `support.html`: "Report a problem" for Plot Armor, Plainlink, No Sale and Stand-In, one section
-  each (`#plot-armor`, `#plainlink`, `#no-sale`, `#stand-in`). Its links open prefilled GitHub issues here (Plot
+- `support.html`: "Report a problem" for Plot Armor, Plainlink, No Sale, Stand-In, Same Size and
+  Pen Name, one section each (`#plot-armor`, `#plainlink`, `#no-sale`, `#stand-in`, `#same-size`,
+  `#pen-name`). Its links open prefilled GitHub issues here (Plot
   Armor's spoiler reports go to plot-armor-packs). Written by hand, unlike the files above.
 
 It also serves the privacy policy of Plainlink, a sibling extension, at `plainlink/privacy.html`:
