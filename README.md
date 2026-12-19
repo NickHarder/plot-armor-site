@@ -25,7 +25,9 @@ It also serves the privacy policy of Plainlink, a sibling extension, at `plainli
 a copy of `store/privacy.html` from the private repository NickHarder/link-cleaner, placed by hand.
 Likewise No Sale's at `no-sale/privacy.html`, a copy of `src/privacy.html` from the private
 repository NickHarder/no-sale, and Stand-In's at `stand-in/privacy.html`, a copy of `src/privacy.html`
-from the private repository NickHarder/stand-in. Plot Armor's daily workflow adds only its own files and leaves these
+from the private repository NickHarder/stand-in. Your Price's is at `your-price/privacy.html`, a copy
+of `src/privacy.html` from NickHarder/your-price with its stylesheet inlined, and `support.html` has
+a `#your-price` section. Plot Armor's daily workflow adds only its own files and leaves these
 alone.
 
 Everything else here (`index.html`, `family/`, `support.html` and those copies aside) is not written by hand. The private code repository's daily workflow builds, signs and

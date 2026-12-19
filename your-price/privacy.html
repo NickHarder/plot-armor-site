@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+  <!-- A copy of src/privacy.html from the repository NickHarder/your-price, placed by hand. -->
+  <head>
+    <meta charset="utf-8" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Your Price privacy</title>
+    <style>
+/* The welcome and privacy pages, in the extension family's tokens. */
+:root {
+  --ground: #f5f1e8;
+  --ink: #1f2430;
+  --muted: #666a76;
+  --hairline: #e4ded1;
+  --accent: #a1122e;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ground: #141a28;
+    --ink: #f5f1e8;
+    --muted: #a9adb8;
+    --hairline: #2a3142;
+    --accent: #f4a3ae;
+  }
+}
+/* The ground fills the whole tab, not only the height of the text. */
+html {
+  background: var(--ground);
+}
+body {
+  font:
+    16px / 1.6 system-ui,
+    sans-serif;
+  margin: 0;
+  color: var(--ink);
+  background: var(--ground);
+}
+main {
+  max-width: 38rem;
+  margin: 3rem auto;
+  padding: 0 1.5rem;
+}
+header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+header img {
+  width: 40px;
+  height: 40px;
+}
+h1 {
+  font-size: 1.5rem;
+  margin: 0;
+}
+h2 {
+  font-size: 1.1rem;
+  margin: 2rem 0 0.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--hairline);
+}
+.lead {
+  color: var(--muted);
+  font-size: 1.05rem;
+}
+strong {
+  color: var(--accent);
+}
+a {
+  color: var(--accent);
+}
+kbd {
+  font: inherit;
+  padding: 0 0.3rem;
+  border: 1px solid var(--hairline);
+  border-radius: 0.25rem;
+}
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Privacy</h1>
+      </header>
+      <p class="lead">Nothing about you leaves your browser.</p>
+
+      <h2>What Your Price keeps</h2>
+      <p>
+        In Chrome's local extension storage, in this browser only: the two switches, and for each
+        site that showed a pricing notice, its name, which wording it used, where on the page the
+        notice was, and when you saw it. In the browser session's memory, which is cleared when
+        Chrome closes: the sites where you pressed “Hide here”, and the signed-out prices it
+        checked in the last 30 minutes.
+      </p>
+
+      <h2>What Your Price reads</h2>
+      <p>
+        On every page, the page's text and the text of its tooltips, to find a notice that says a
+        price was set using your personal data, and the prices near it. On Amazon, Walmart and
+        Target product pages, when the signed-out check is on, the product's id, title and price.
+        It reads nothing you type.
+      </p>
+
+      <h2>What Your Price sends</h2>
+      <p>
+        Nothing about you. When you turn on the signed-out check, and only then, it loads the
+        product page you're on once more, from the same shop, without your cookies, and a second
+        time when the prices differ. That request carries nothing from your page, your account or
+        your history. Your Price has no account, no analytics and no server, and shares nothing
+        with the shops or anyone else.
+      </p>
+
+      <h2>Removing your data</h2>
+      <p>
+        “Forget this list” in the popup deletes the list of sites. Turning the signed-out check off
+        gives back Chrome's access to the shops. Removing Your Price from Chrome deletes everything
+        it kept.
+      </p>
+
+      <h2>Contact</h2>
+      <p>
+        Questions about this policy, or a problem to report: the
+        <a href="../support.html#your-price">support page</a>.
+      </p>
+      <p>Last updated 19 December 2026. Nothing about you leaves your browser.</p>
+    </main>
+  </body>
+</html>
