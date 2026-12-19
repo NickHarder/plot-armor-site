@@ -9,11 +9,13 @@ by GitHub Pages at `https://nickharder.github.io/plot-armor-site/`:
 - `daily.json`: the signed daily file the extension downloads once a day (trending titles and
   their packs). The extension refuses it unless its ECDSA P-256 signature checks out.
 - `privacy.html`: the privacy policy, the same page the extension carries.
-- `index.html`: the family page, "Extensions by Nick Harder" ("The web, minus the catch."), one card each for Plot
-  Armor, No Sale, Plainlink and Stand-In with its tagline, its 15-second promo video
-  (`family/<name>.mp4`, a copy of each repository's `store/promo-video.mp4`) and its icon
-  (`family/<name>.png`). Written by hand; the store links for the three still in review say
-  "Coming soon to Chrome" until each is published.
+- `index.html`: the family page, "Nick's picks" ("The web, minus the catch."), a one-stop page for
+  all six extensions: a row of quick links at the top, then one card each for Plot Armor, No Sale,
+  Plainlink, Stand-In, Same Size and Pen Name with its tagline, a "How I use it" line in Nick's
+  words, its 15-second promo video (`family/<name>.mp4`, a copy of each repository's
+  `store/promo-video.mp4`) and its icon (`family/<name>.png`). Same Size has no promo video yet, so
+  its card shows an example of its notice in HTML instead. Written by hand; the store links for the
+  extensions not yet published say "Coming soon to Chrome" until each is.
 - `support.html`: "Report a problem" for Plot Armor, Plainlink, No Sale, Stand-In, Same Size and
   Pen Name, one section each (`#plot-armor`, `#plainlink`, `#no-sale`, `#stand-in`, `#same-size`,
   `#pen-name`). Its links open prefilled GitHub issues here (Plot
