@@ -79,21 +79,22 @@ kbd {
       <header>
         <h1>Stand-In privacy</h1>
       </header>
-      <p class="lead">Stand-In collects nothing and sends nothing. Last updated 18 December 2026.</p>
+      <p class="lead">Stand-In collects nothing and sends nothing. Last updated 19 December 2026.</p>
 
       <h2>What it reads</h2>
       <p>
         Only the message box on ChatGPT, Claude, Gemini, Copilot and Perplexity: text you paste into
         it, and, while the "When you type" setting is on, text you type into it. It reads that text
         in your browser, before the chat site gets your message, to find details to swap. It runs
-        on no other site.
+        on no other site. To keep a chat's name out of the tab, it also sets the title of those
+        pages to the site's name; the title the page wanted is kept in that page alone.
       </p>
 
       <h2>What it keeps</h2>
       <p>
         In your browser's storage for this extension: your settings (the paste mode for each chat
-        site, which kinds of detail to change, whether typing is checked, and whether replies show
-        the real details), and your private list of words to always hide, if you make one. These
+        site, which kinds of detail to change, whether typing is checked, whether replies show
+        the real details, and whether tab titles are plain and trackers blocked), and your private list of words to always hide, if you make one. These
         stay in this browser's local storage; they are not synced to your other devices. While a
         chat tab is open, that tab remembers which stand-in it gave each person, so the same person
         keeps the same stand-in; this list lives in the tab's memory and is gone when the tab closes.
@@ -121,7 +122,12 @@ kbd {
         copilot.microsoft.com and www.perplexity.ai". That is what lets Stand-In hold a paste and put
         the changed text in. "Storage" keeps your settings. The right-click menu permission adds
         "Always hide" when you select text; Chrome gives Stand-In the selected words only when you
-        pick it, and they go on your private list on this device.
+        pick it, and they go on your private list in this browser. "Block content on any page"
+        is the blocking of session recorders and ad pixels: Chrome itself blocks requests from
+        chat sites to a fixed list of those services, from rules inside the extension, and
+        Stand-In reads none of them. It applies to the five chat sites above and to DeepSeek,
+        Mistral, Poe, Character.AI, Meta AI, Grok, Qwen and Pi. "The open tab" lets the popup ask
+        Chrome how many it blocked on the tab you opened it on.
       </p>
 
       <h2>Questions</h2>
