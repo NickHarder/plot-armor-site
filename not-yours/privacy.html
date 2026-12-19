@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <!-- A copy of src/privacy.html from the repository NickHarder/not-yours, placed by hand. -->
+  <head>
+    <meta charset="utf-8" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Not Yours privacy</title>
+    <style>
+/* The welcome and privacy pages, in the extension family's tokens. */
+:root {
+  --ground: #f5f1e8;
+  --ink: #1f2430;
+  --muted: #5d616d;
+  --hairline: #e4ded1;
+  --accent: #4a5568;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ground: #141a28;
+    --ink: #f5f1e8;
+    --muted: #a9adb8;
+    --hairline: #2a3142;
+    --accent: #c3ccd9;
+  }
+}
+/* The ground fills the whole tab, not only the height of the text. */
+html {
+  background: var(--ground);
+}
+body {
+  font:
+    16px / 1.6 system-ui,
+    sans-serif;
+  margin: 0;
+  color: var(--ink);
+  background: var(--ground);
+}
+main {
+  max-width: 38rem;
+  margin: 3rem auto;
+  padding: 0 1.5rem;
+}
+header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+header img {
+  width: 40px;
+  height: 40px;
+}
+h1 {
+  font-size: 1.5rem;
+  margin: 0;
+}
+h2 {
+  font-size: 1.1rem;
+  margin: 2rem 0 0.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--hairline);
+}
+.lead {
+  color: var(--muted);
+  font-size: 1.05rem;
+}
+strong {
+  color: var(--accent);
+}
+a {
+  color: var(--accent);
+}
+kbd {
+  font: inherit;
+  padding: 0 0.3rem;
+  border: 1px solid var(--hairline);
+  border-radius: 0.25rem;
+}
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Privacy</h1>
+      </header>
+      <p class="lead">Nothing leaves your browser.</p>
+
+      <h2>What Not Yours keeps</h2>
+      <p>
+        Its switches, in Chrome's local extension storage, in this browser only: whether it is on,
+        which stores are off, and whether the copy links and the rental count are shown. Nothing
+        about the pages you visit or what you buy.
+      </p>
+
+      <h2>What Not Yours reads</h2>
+      <p>
+        It runs only on the pages of www.amazon.com, www.primevideo.com, www.audible.com,
+        tv.apple.com, play.google.com, athome.fandango.com, store.steampowered.com,
+        store.playstation.com and www.xbox.com. There it reads the item's title, its format, the
+        Buy and Rent buttons and their prices, to write its line. It reads nothing you type and
+        keeps nothing it reads.
+      </p>
+
+      <h2>What Not Yours sends</h2>
+      <p>
+        Nothing. It makes no network requests, has no account, no analytics and no server. A link
+        to a DRM-free copy opens another store's search only when you click it.
+      </p>
+
+      <h2>Removing your data</h2>
+      <p>Removing Not Yours from Chrome deletes its switches, the only thing it kept.</p>
+
+      <h2>Contact</h2>
+      <p>
+        Questions about this policy, or a problem to report: the
+        <a href="../support.html#not-yours">support page</a>.
+      </p>
+      <p>Last updated 19 December 2026. Nothing leaves your browser.</p>
+    </main>
+  </body>
+</html>
