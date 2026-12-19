@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <!-- A copy of src/privacy.html from the private repository NickHarder/pen-name, placed by hand. -->
+  <head>
+    <meta charset="utf-8" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Pen Name privacy</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style>
+/* The welcome and privacy pages, in the extension family's tokens. */
+:root {
+  --ground: #f5f1e8;
+  --ink: #1f2430;
+  --muted: #666a76;
+  --hairline: #e4ded1;
+  --accent: #0f6273;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ground: #141a28;
+    --ink: #f5f1e8;
+    --muted: #a9adb8;
+    --hairline: #2a3142;
+    --accent: #86d0db;
+  }
+}
+body {
+  font:
+    16px / 1.6 system-ui,
+    sans-serif;
+  margin: 0;
+  color: var(--ink);
+  background: var(--ground);
+}
+main {
+  max-width: 38rem;
+  margin: 3rem auto;
+  padding: 0 1.5rem;
+}
+header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+header img {
+  width: 40px;
+  height: 40px;
+}
+h1 {
+  font-size: 1.5rem;
+  margin: 0;
+}
+h2 {
+  font-size: 1.1rem;
+  margin: 2rem 0 0.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--hairline);
+}
+.lead {
+  color: var(--muted);
+  font-size: 1.05rem;
+}
+strong {
+  color: var(--accent);
+}
+a {
+  color: var(--accent);
+}
+kbd {
+  font: inherit;
+  padding: 0 0.3rem;
+  border: 1px solid var(--hairline);
+  border-radius: 0.25rem;
+}
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Pen Name privacy</h1>
+      </header>
+      <p class="lead">Pen Name collects nothing and sends nothing. Last updated 19 December 2026.</p>
+      <h2>What it reads</h2>
+      <p>
+        Only the text box you ask it to check, and only when you ask: when you click “Check what
+        I’m writing”, pick “Check my writing with Pen Name” from the right-click menu, or press its
+        shortcut. It reads that box’s text in your browser and keeps reading it while its panel is
+        open, so the list updates as you type. It reads nothing else on the page and never runs on
+        a page by itself.
+      </p>
+      <h2>What it keeps</h2>
+      <p>
+        In this browser’s storage for the extension: your settings (the spelling to fix toward and
+        what to check) and your usual writing, if you paste some. They stay in this browser and are
+        not synced to your other devices. When you open the writing pad from a page, the post is
+        handed over in the browser’s memory and removed as soon as the pad opens. Removing the
+        extension deletes everything.
+      </p>
+      <h2>What it sends</h2>
+      <p>
+        Nothing. Pen Name has no server and makes no network requests. Its rules and its lists of
+        names and places are part of the extension. The plain-voice rewrite uses the language model
+        built into Chrome, which runs on your computer; Chrome downloads that model itself, once,
+        the first time any extension or site uses it.
+      </p>
+      <h2>Permissions</h2>
+      <p>
+        Chrome asks for no access to the sites you visit. “activeTab” and “scripting” let Pen Name
+        check the page you’re on at the moment you ask it to, and no other. “Storage” keeps your
+        settings. The right-click menu permission adds “Check my writing with Pen Name” to text
+        boxes.
+      </p>
+      <h2>Questions</h2>
+      <p>
+        <a href="https://nickharder.github.io/plot-armor-site/support.html#pen-name">Report a problem</a>.
+        Nothing leaves your browser.
+      </p>
+    </main>
+  </body>
+</html>

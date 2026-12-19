@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Nick Harder: browser extensions that take the catch out of the web</title>
+    <meta name="description" content="Four free Chrome extensions: Plot Armor, No Sale, Plainlink and Stand-In. Each removes one catch from the web, and nothing leaves your browser.">
+    <style>
+      :root {
+        --paper: #f5f1e8;
+        --card: #ffffff;
+        --text: #1f2430;
+        --muted: #666a76;
+        --line: #e4ded1;
+        --plot-armor: #1d2a44;
+        --plainlink: #0b6e4f;
+        --no-sale: #a33b27;
+        --stand-in: #5b2a6e;
+        color-scheme: light;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --paper: #141a28;
+          --card: #1c2333;
+          --text: #e9e7e2;
+          --muted: #a9adb8;
+          --line: #2e384d;
+          --plot-armor: #e6a54a;
+          --plainlink: #5fd3a6;
+          --no-sale: #f2b8a0;
+          --stand-in: #c9a3e6;
+          color-scheme: dark;
+        }
+      }
+      * { box-sizing: border-box; }
+      body {
+        background: var(--paper);
+        color: var(--text);
+        font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif;
+        margin: 0 auto;
+        max-width: 960px;
+        padding: 48px 20px 56px;
+      }
+      header { text-align: center; margin-bottom: 40px; }
+      h1 { font-size: 44px; letter-spacing: -0.02em; margin: 0; }
+      .line { font-size: 22px; font-weight: 600; margin: 8px 0 0; }
+      .lead { color: var(--muted); margin: 12px auto 0; max-width: 560px; }
+      .family { display: grid; gap: 24px; grid-template-columns: repeat(2, 1fr); }
+      @media (max-width: 720px) { .family { grid-template-columns: 1fr; } }
+      article {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 18px;
+        display: flex;
+        flex-direction: column;
+        padding: 22px;
+      }
+      .name { align-items: center; display: flex; gap: 14px; }
+      .name img { height: 56px; width: 56px; }
+      h2 { font-size: 24px; margin: 0; }
+      .tagline { font-size: 19px; font-weight: 700; margin: 14px 0 4px; }
+      .what { color: var(--muted); margin: 0 0 16px; }
+      video { aspect-ratio: 16 / 9; background: #000; border-radius: 12px; width: 100%; }
+      .actions { align-items: center; display: flex; flex-wrap: wrap; gap: 8px 16px; margin-top: 16px; }
+      .cta {
+        border-radius: 999px;
+        color: #fff;
+        font-weight: 700;
+        padding: 9px 20px;
+        text-decoration: none;
+      }
+      .soon { color: var(--muted); font-weight: 600; }
+      .small { font-size: 14px; }
+      #plot-armor .tagline, #plot-armor .small a { color: var(--plot-armor); }
+      #no-sale .tagline, #no-sale .small a { color: var(--no-sale); }
+      #plainlink .tagline, #plainlink .small a { color: var(--plainlink); }
+      #stand-in .tagline, #stand-in .small a { color: var(--stand-in); }
+      #plot-armor .cta { background: #1d2a44; }
+      footer { color: var(--muted); font-size: 14px; margin-top: 40px; text-align: center; }
+      footer a { color: inherit; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Extensions by Nick Harder</h1>
+      <p class="line">The web, minus the catch.</p>
+      <p class="lead">Four free Chrome extensions. Each takes one catch out of the web, and none of them needs an account. Nothing leaves your browser.</p>
+    </header>
+    <main class="family">
+      <article id="plot-armor">
+        <div class="name"><img src="family/plot-armor.png" alt=""><h2>Plot Armor</h2></div>
+        <p class="tagline">Stay online. Stay unspoiled.</p>
+        <p class="what">Blurs spoilers for the shows and films you choose, before you read them.</p>
+        <video src="family/plot-armor.mp4#t=1.5" controls muted playsinline preload="metadata"></video>
+        <div class="actions">
+          <a class="cta" href="https://chromewebstore.google.com/detail/plot-armor/lgadnhmifdlafjompobnbaoogfjcjnej">Add to Chrome. It’s free.</a>
+          <span class="small"><a href="privacy.html">Privacy</a> · <a href="support.html#plot-armor">Report a problem</a></span>
+        </div>
+      </article>
+      <article id="no-sale">
+        <div class="name"><img src="family/no-sale.png" alt=""><h2>No Sale</h2></div>
+        <p class="tagline">Judge the price, not the discount.</p>
+        <p class="what">Hides “was” prices and % off on Amazon, Walmart, Target, Best Buy, eBay and Etsy.</p>
+        <video src="family/no-sale.mp4#t=1.5" controls muted playsinline preload="metadata"></video>
+        <div class="actions">
+          <span class="soon">Coming soon to Chrome</span>
+          <span class="small"><a href="no-sale/privacy.html">Privacy</a> · <a href="support.html#no-sale">Report a problem</a></span>
+        </div>
+      </article>
+      <article id="plainlink">
+        <div class="name"><img src="family/plainlink.png" alt=""><h2>Plainlink</h2></div>
+        <p class="tagline">Open the link. Leave the tracker.</p>
+        <p class="what">Removes tracking from every link before it loads.</p>
+        <video src="family/plainlink.mp4#t=1.5" controls muted playsinline preload="metadata"></video>
+        <div class="actions">
+          <span class="soon">Coming soon to Chrome</span>
+          <span class="small"><a href="plainlink/privacy.html">Privacy</a> · <a href="support.html#plainlink">Report a problem</a></span>
+        </div>
+      </article>
+      <article id="stand-in">
+        <div class="name"><img src="family/stand-in.png" alt=""><h2>Stand-In</h2></div>
+        <p class="tagline">The question stays. You don’t.</p>
+        <p class="what">Swaps your name, age and contact details for stand-ins before a chatbot sees them.</p>
+        <video src="family/stand-in.mp4#t=1.5" controls muted playsinline preload="metadata"></video>
+        <div class="actions">
+          <span class="soon">Coming soon to Chrome</span>
+          <span class="small"><a href="stand-in/privacy.html">Privacy</a> · <a href="support.html#stand-in">Report a problem</a></span>
+        </div>
+      </article>
+    </main>
+    <footer>Every extension by Nick Harder is free and keeps everything in your browser. <a href="support.html">Report a problem</a></footer>
+  </body>
+</html>
