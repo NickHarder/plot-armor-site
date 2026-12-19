@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <!-- A copy of src/privacy.html from the repository NickHarder/checkout-snitch, placed by hand. -->
+  <head>
+    <meta charset="utf-8" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Checkout Snitch privacy</title>
+    <style>
+/* The welcome and privacy pages, in the extension family's tokens. */
+:root {
+  --ground: #f5f1e8;
+  --ink: #1f2430;
+  --muted: #666a76;
+  --hairline: #e4ded1;
+  --accent: #8e1f57;
+  --card: #ffffff;
+  --button: #8e1f57;
+  --on-button: #ffffff;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ground: #141a28;
+    --ink: #f5f1e8;
+    --muted: #a9adb8;
+    --hairline: #2a3142;
+    --accent: #f6a6c9;
+    --card: #1c2334;
+    --button: #f6a6c9;
+    --on-button: #141a28;
+  }
+}
+/* The ground fills the whole tab, not only the height of the text. */
+html {
+  background: var(--ground);
+}
+body {
+  font:
+    16px / 1.6 system-ui,
+    sans-serif;
+  margin: 0;
+  color: var(--ink);
+  background: var(--ground);
+}
+main {
+  max-width: 38rem;
+  margin: 3rem auto;
+  padding: 0 1.5rem;
+}
+header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+header img {
+  width: 40px;
+  height: 40px;
+}
+h1 {
+  font-size: 1.5rem;
+  margin: 0;
+}
+h2 {
+  font-size: 1.1rem;
+  margin: 2rem 0 0.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--hairline);
+}
+.lead {
+  color: var(--muted);
+  font-size: 1.05rem;
+}
+strong {
+  color: var(--accent);
+}
+a {
+  color: var(--accent);
+}
+kbd {
+  font: inherit;
+  padding: 0 0.3rem;
+  border: 1px solid var(--hairline);
+  border-radius: 0.25rem;
+}
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Privacy</h1>
+      </header>
+      <p class="lead">Nothing leaves your browser.</p>
+
+      <h2>What Checkout Snitch reads</h2>
+      <p>
+        Only requests that pages send to the eight ad networks it knows (Meta, TikTok, Google Ads,
+        Google Analytics, Pinterest, Snapchat, Reddit and Microsoft Ads), including what those
+        requests carry. It reads the address of the tab that sent them, to tell a checkout page from
+        any other. It never reads what you type, the pages themselves, or any other request.
+      </p>
+
+      <h2>What Checkout Snitch keeps</h2>
+      <p>
+        In Chrome's extension storage, in this browser only. While a tab is open: what that tab sent
+        to each network, in plain words. For each purchase, for 30 days and at most 50: the shop's
+        site, the time, the total, the item names and which kinds of personal detail were attached
+        (for example "email, scrambled"). The personal details themselves, scrambled or not, are
+        never stored. It also keeps your switches and the sites you allowed.
+      </p>
+
+      <h2>What Checkout Snitch sends</h2>
+      <p>
+        Nothing. It makes no network requests of its own, has no account, no analytics and no
+        server, and shares nothing with the shops, the ad networks or anyone else.
+      </p>
+
+      <h2>Removing your data</h2>
+      <p>
+        "Forget all receipts" on the Past receipts page deletes every receipt. A tab's receipt goes
+        when the tab closes. Removing Checkout Snitch from Chrome deletes everything it kept.
+      </p>
+
+      <h2>Contact</h2>
+      <p>
+        Questions about this policy, or a problem to report: the
+        <a href="https://nickharder.github.io/plot-armor-site/support.html#checkout-snitch">support page</a>.
+      </p>
+      <p>Last updated 19 December 2026. Nothing leaves your browser.</p>
+    </main>
+  </body>
+</html>
