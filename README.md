@@ -9,7 +9,7 @@ by GitHub Pages at `https://nickharder.github.io/plot-armor-site/`:
 - `daily.json`: the signed daily file the extension downloads once a day (trending titles and
   their packs). The extension refuses it unless its ECDSA P-256 signature checks out.
 - `privacy.html`: the privacy policy, the same page the extension carries.
-- `index.html`: the Small Print family page ("The web, minus the catch."), one card each for Plot
+- `index.html`: the family page, "Extensions by Nick Harder" ("The web, minus the catch."), one card each for Plot
   Armor, No Sale, Plainlink and Stand-In with its tagline, its 15-second promo video
   (`family/<name>.mp4`, a copy of each repository's `store/promo-video.mp4`) and its icon
   (`family/<name>.png`). Written by hand; the store links for the three still in review say
