@@ -12,16 +12,35 @@
     <main>
       <header>
         <img src="icon.png" alt="">
-        <h1>Plot Armor Images privacy</h1>
+        <h1>What Plot Armor Images reads, keeps and sends</h1>
       </header>
-      <p><strong>What it reads.</strong> The pictures on the pages you open. Each picture near the screen is downloaded again by the add-on and its text is read on this device, by a reader bundled with the add-on.</p>
-      <p><strong>Known spoiler pictures (on unless you turn it off).</strong> People list known spoiler pictures for a title in a public repository, where each list is reviewed. Only a fingerprint of each picture is kept: 64 bits made from the picture shrunk to 9 by 8 grey dots, which cannot be turned back into the picture. The add-on makes the same fingerprint of a picture on the page, on this device, and blurs it when it is close to a listed one for a title you block. Once a day the add-on downloads the list, signed, from the same site as Plot Armor's daily file: one request that names nothing about you.</p>
-      <p><strong>Ask AI (only where Chrome's on-device AI is ready).</strong> On a computer where Chrome has its built-in model (Gemini Nano) ready, the hover card of a blurred picture offers "Ask AI". On a click, the add-on gives that picture and the blocked title's name to the model, which Chrome runs on this device, and shows its answer: likely a spoiler, likely safe, or could not tell. Nothing is sent anywhere. The add-on never downloads the model by itself; the popup offers that on a click, where Chrome allows it.</p>
-      <p><strong>Picture match (beta, off unless you turn it on).</strong> A picture is also turned into 512 numbers by an image model bundled with the add-on (OpenAI's CLIP, MIT licence) and compared with numbers made from posters and episode pictures of the titles you block. Once a day the add-on downloads those numbers, signed, from the same site as Plot Armor's daily file: one request that names nothing about you.</p>
-      <p><strong>What it sends.</strong> Nothing leaves your browser. The add-on asks Plot Armor, on this device, which titles you block; the picture's address goes nowhere else.</p>
-      <p><strong>What it stores.</strong> Your switch, the pictures you marked "Not a spoiler" (their addresses), and two counts. Text read from pictures is kept in memory only, until the browser closes.</p>
-      <p><strong>What others can see.</strong> A blurred picture is visible to the page as blurred, as with Plot Armor.</p>
-      <p><strong>Credits.</strong> Text reading by Tesseract.js and Tesseract (Apache License 2.0) with Tesseract's English model. Picture matching by OpenAI's CLIP (MIT licence) through ONNX Runtime Web (MIT licence); reference pictures from TVmaze (CC BY-SA).</p>
+      <p>In short: it reads pictures inside your browser to find spoilers, and nothing about you leaves your browser.</p>
+
+      <h2>What it reads</h2>
+      <p>The pictures on the pages you open, as they come near the screen. It asks the picture's own address for the picture again, without cookies, and reads the text in it with a reader that comes with the add-on. It does not run on banks, email or document editors, nor on sites you turned Plot Armor off for.</p>
+      <p>It asks Plot Armor, inside your browser, which titles you block.</p>
+
+      <h2>Known spoiler pictures</h2>
+      <p>On unless you turn it off. People list known spoiler pictures for a title in a public repository, where each list is reviewed. Only a fingerprint of each picture is kept: 64 bits made from the picture shrunk to 9 by 8 grey dots, which cannot be turned back into the picture. The add-on makes the same fingerprint of a picture on the page and blurs it when it is close to a listed one for a title you block.</p>
+
+      <h2>Picture match (beta)</h2>
+      <p>Off unless you turn it on. A picture is also turned into 512 numbers by an image model that comes with the add-on, and compared with numbers made from posters and episode pictures of the titles you block.</p>
+
+      <h2>Ask AI</h2>
+      <p>Only where Chrome has its own model (Gemini Nano) ready. When you choose "Ask AI" on a blurred picture, that picture and the title's name go to the model, which Chrome runs in your browser. The add-on never downloads the model by itself: its popup offers that, where Chrome allows it.</p>
+
+      <h2>What it sends</h2>
+      <p>Nothing about you. Once a day it downloads two public, signed files from nickharder.github.io: the list of known spoiler pictures and the numbers for the picture match. Each is a plain request with no cookies and nothing about you or your browsing in it. Like any download, that server sees your IP address, and so does the server a picture is read from, which your browser has already asked for the same picture.</p>
+      <p>There is no account, no analytics and no tracking.</p>
+
+      <h2>What it keeps</h2>
+      <p>In your browser's storage for this add-on: your switches, the addresses of the pictures you marked "Not a spoiler", how many pictures were read and blurred, and the last daily files. Text read from pictures is kept in memory only, until the browser closes. Removing the add-on deletes everything.</p>
+
+      <h2>What a site can still see</h2>
+      <p>A site's own code can see that a picture on its page is blurred. It cannot see why, or which titles you block.</p>
+
+      <h2>Credits</h2>
+      <p>Text reading by Tesseract.js and Tesseract (Apache License 2.0) with Tesseract's English model. Picture matching by OpenAI's CLIP (MIT licence) through ONNX Runtime Web (MIT licence). Reference pictures from TVmaze (CC BY-SA).</p>
     </main>
   </body>
 </html>
