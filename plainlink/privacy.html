@@ -1,59 +1,19 @@
 <!doctype html>
-<html lang="en">
+<!-- Written by tools/publish-privacy.mjs from the extension's own privacy page. -->
+<html lang="en" data-ext="plainlink">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Plainlink: privacy</title>
-    <style>
-      :root {
-        --ink: #0b6e4f;
-        --paper: #f5f1e8;
-        --text: #1f2430;
-        --line: #e4ded1;
-        color-scheme: light;
-      }
-      @media (prefers-color-scheme: dark) {
-        :root {
-          --ink: #7fd3b0;
-          --paper: #10201a;
-          --text: #e9e7e2;
-          --line: #2b4038;
-          color-scheme: dark;
-        }
-      }
-      body {
-        background: var(--paper);
-        color: var(--text);
-        font: 15px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif;
-        margin: 0 auto;
-        max-width: 640px;
-        padding: 24px 20px 40px;
-      }
-      h1 {
-        color: var(--ink);
-        font-size: 24px;
-      }
-      h2 {
-        border-top: 1px solid var(--line);
-        color: var(--ink);
-        font-size: 17px;
-        margin-top: 28px;
-        padding-top: 16px;
-      }
-      li {
-        margin-bottom: 8px;
-      }
-      a {
-        color: var(--ink);
-      }
-    </style>
+    <title>Plainlink privacy</title>
+    <link rel="icon" href="icon.png">
+    <link rel="stylesheet" href="../page.css">
   </head>
   <body>
-    <!-- The hosted privacy policy the Chrome Web Store listing links to. Its facts are those of
-         docs/store/privacy-policy.md; change both together. The page loads nothing from the
-         network. -->
     <main>
-      <h1>What Plainlink handles, keeps and sends</h1>
+      <header>
+        <img src="icon.png" alt="">
+        <h1>What Plainlink handles, keeps and sends</h1>
+      </header>
       <p>In short: Plainlink sends nothing anywhere. It has no server, no account, no analytics and
         no remote rules. Nothing leaves your browser.</p>
 
@@ -91,7 +51,7 @@
 
       <h2>Contact</h2>
       <p>Questions about this policy, or a problem to report: the
-        <a href="https://nickharder.github.io/plot-armor-site/support.html#plainlink">support page</a>.</p>
+        <a href="../support.html#plainlink">support page</a>.</p>
 
       <p><small>Last updated 18 December 2026.</small></p>
     </main>

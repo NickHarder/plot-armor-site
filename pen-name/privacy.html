@@ -1,83 +1,17 @@
 <!doctype html>
-<html lang="en">
-  <!-- A copy of src/privacy.html from the private repository NickHarder/pen-name, placed by hand. -->
+<!-- Written by tools/publish-privacy.mjs from the extension's own privacy page. -->
+<html lang="en" data-ext="pen-name">
   <head>
-    <meta charset="utf-8" />
-    <meta name="color-scheme" content="light dark" />
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Pen Name privacy</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <style>
-/* The welcome and privacy pages, in the extension family's tokens. */
-:root {
-  --ground: #f5f1e8;
-  --ink: #1f2430;
-  --muted: #666a76;
-  --hairline: #e4ded1;
-  --accent: #0f6273;
-  color-scheme: light dark;
-}
-@media (prefers-color-scheme: dark) {
-  :root {
-    --ground: #141a28;
-    --ink: #f5f1e8;
-    --muted: #a9adb8;
-    --hairline: #2a3142;
-    --accent: #86d0db;
-  }
-}
-body {
-  font:
-    16px / 1.6 system-ui,
-    sans-serif;
-  margin: 0;
-  color: var(--ink);
-  background: var(--ground);
-}
-main {
-  max-width: 38rem;
-  margin: 3rem auto;
-  padding: 0 1.5rem;
-}
-header {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-}
-header img {
-  width: 40px;
-  height: 40px;
-}
-h1 {
-  font-size: 1.5rem;
-  margin: 0;
-}
-h2 {
-  font-size: 1.1rem;
-  margin: 2rem 0 0.5rem;
-  padding-top: 1.25rem;
-  border-top: 1px solid var(--hairline);
-}
-.lead {
-  color: var(--muted);
-  font-size: 1.05rem;
-}
-strong {
-  color: var(--accent);
-}
-a {
-  color: var(--accent);
-}
-kbd {
-  font: inherit;
-  padding: 0 0.3rem;
-  border: 1px solid var(--hairline);
-  border-radius: 0.25rem;
-}
-    </style>
+    <link rel="icon" href="icon.png">
+    <link rel="stylesheet" href="../page.css">
   </head>
   <body>
     <main>
       <header>
+        <img src="icon.png" alt="">
         <h1>Pen Name privacy</h1>
       </header>
       <p class="lead">Pen Name collects nothing and sends nothing. Last updated 19 December 2026.</p>
@@ -113,7 +47,7 @@ kbd {
       </p>
       <h2>Questions</h2>
       <p>
-        <a href="https://nickharder.github.io/plot-armor-site/support.html#pen-name">Report a problem</a>.
+        <a href="../support.html#pen-name">Report a problem</a>.
         Nothing leaves your browser.
       </p>
     </main>
