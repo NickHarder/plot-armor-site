@@ -3,88 +3,37 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Report a problem: Plot Armor, Plainlink, No Sale, Stand-In</title>
-    <style>
-      :root {
-        --paper: #f5f1e8;
-        --text: #1f2430;
-        --muted: #666a76;
-        --line: #e4ded1;
-        --plot-armor: #1d2a44;
-        --plainlink: #0b6e4f;
-        --no-sale: #a33b27;
-        --stand-in: #5b2a6e;
-        --same-size: #1f5c8a;
-        --not-yours: #4a5568;
-        --opt-out-receipts: #3b3d98;
-        --your-price: #a1122e;
-        --checkout-snitch: #8e1f57;
-        color-scheme: light;
-      }
-      @media (prefers-color-scheme: dark) {
-        :root {
-          --paper: #141a28;
-          --text: #e9e7e2;
-          --muted: #a9adb8;
-          --line: #2e384d;
-          --plot-armor: #e6a54a;
-          --plainlink: #5fd3a6;
-          --no-sale: #f2b8a0;
-          --stand-in: #c9a3e6;
-          --same-size: #9cc7ea;
-          --not-yours: #c3ccd9;
-          --opt-out-receipts: #b7baf4;
-          --your-price: #f4a3ae;
-          --checkout-snitch: #f6a6c9;
-          color-scheme: dark;
-        }
-      }
-      body {
-        background: var(--paper);
-        color: var(--text);
-        font: 15px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif;
-        margin: 0 auto;
-        max-width: 640px;
-        padding: 24px 20px 40px;
-      }
-      h1 {
-        font-size: 24px;
-      }
-      h2 {
-        border-top: 1px solid var(--line);
-        font-size: 17px;
-        margin-top: 28px;
-        padding-top: 16px;
-      }
-      .lead,
-      .note {
-        color: var(--muted);
-      }
-      #plot-armor h2, #plot-armor a { color: var(--plot-armor); }
-      #plainlink h2, #plainlink a { color: var(--plainlink); }
-      #no-sale h2, #no-sale a { color: var(--no-sale); }
-      #stand-in h2, #stand-in a { color: var(--stand-in); }
-      #same-size h2, #same-size a { color: var(--same-size); }
-      #not-yours h2, #not-yours a { color: var(--not-yours); }
-      #opt-out-receipts h2, #opt-out-receipts a { color: var(--opt-out-receipts); }
-      #your-price h2, #your-price a { color: var(--your-price); }
-      #checkout-snitch h2, #checkout-snitch a { color: var(--checkout-snitch); }
-      ul {
-        padding-left: 20px;
-      }
-    </style>
+    <title>Report a problem with an extension by Nick Harder</title>
+    <link rel="icon" href="plot-armor-images/icon.png">
+    <link rel="stylesheet" href="page.css">
   </head>
   <body>
-    <!-- One support page for the four extensions. Each link opens a GitHub issue page with a
+    <!-- One support page for every extension. Each link opens a GitHub issue page with a
          title and questions filled in; nothing is sent unless the person submits it there. -->
     <main>
       <h1>Report a problem</h1>
-      <p class="lead">None of these extensions sends anything from your browser, so the only way
-        we hear about a problem is you telling us. Each link below opens a GitHub issue page with
-        a few questions filled in. You read and edit it, and nothing is sent until you submit it.
-        Please leave out anything personal, such as a page address you'd rather not share.</p>
+      <p class="lead">No extension here reports back, so a problem gets fixed only if you say
+        so. Each link opens a GitHub issue page with a few questions filled
+        in. Nothing is sent until you submit it. Issues are public, and need a GitHub account, so
+        leave out anything personal.</p>
+      <nav aria-label="Extensions">
+        <ul class="jump">
+          <li data-ext="plot-armor"><a href="#plot-armor">Plot Armor</a></li>
+          <li data-ext="no-sale"><a href="#no-sale">No Sale</a></li>
+          <li data-ext="same-size"><a href="#same-size">Same Size</a></li>
+          <li data-ext="your-price"><a href="#your-price">Your Price</a></li>
+          <li data-ext="not-yours"><a href="#not-yours">Not Yours</a></li>
+          <li data-ext="guest-pass"><a href="#guest-pass">Guest Pass</a></li>
+          <li data-ext="plainlink"><a href="#plainlink">Plainlink</a></li>
+          <li data-ext="checkout-snitch"><a href="#checkout-snitch">Checkout Snitch</a></li>
+          <li data-ext="not-sent-yet"><a href="#not-sent-yet">Not Sent Yet</a></li>
+          <li data-ext="opt-out-receipts"><a href="#opt-out-receipts">Opt-Out Receipts</a></li>
+          <li data-ext="stand-in"><a href="#stand-in">Stand-In</a></li>
+          <li data-ext="pen-name"><a href="#pen-name">Pen Name</a></li>
+        </ul>
+      </nav>
 
-      <section id="plot-armor">
+      <section id="plot-armor" data-ext="plot-armor">
         <h2>Plot Armor</h2>
         <ul>
           <li><a href="https://github.com/NickHarder/plot-armor-packs/issues/new?title=A%20spoiler%20got%20through&amp;body=Which%20title%20was%20it%20about%3F%0A%0AWhich%20name%20or%20words%20gave%20it%20away%3F%0A%0AOn%20which%20site%3F%0A">A spoiler got through</a></li>
@@ -95,17 +44,7 @@
         <p class="note">The popup's own report links fill in your blocked titles and the version for you.</p>
       </section>
 
-      <section id="plainlink">
-        <h2>Plainlink</h2>
-        <ul>
-          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BPlainlink%5D%20A%20link%20broke&amp;body=On%20which%20site%3F%0A%0AWhich%20parameter%20did%20Plainlink%20remove%2C%20if%20you%20know%3F%0A%0AWhat%20went%20wrong%3F%0A%0APlainlink%20version%3A%20">A link broke after cleaning</a></li>
-          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BPlainlink%5D%20Tracking%20left%20in%20a%20link&amp;body=On%20which%20site%3F%0A%0AWhich%20parameter%20was%20left%3F%20(Just%20its%20name%2C%20not%20the%20whole%20link.)%0A%0APlainlink%20version%3A%20">Tracking was left in a link</a></li>
-          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BPlainlink%5D%20&amp;body=What%20happened%3F%0A%0AWhat%20did%20you%20expect%3F%0A%0APlainlink%20version%3A%20">Anything else</a></li>
-        </ul>
-        <p class="note">To keep a site working right away, turn Plainlink off for it from the popup.</p>
-      </section>
-
-      <section id="no-sale">
+      <section id="no-sale" data-ext="no-sale">
         <h2>No Sale</h2>
         <ul>
           <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BNo%20Sale%5D%20A%20discount%20still%20shows&amp;body=Which%20shop%20and%20which%20kind%20of%20page%3F%20(Product%2C%20search%2C%20deals...)%0A%0AWhat%20still%20shows%3F%20(A%20%22was%22%20price%2C%20a%20percent%20saved%2C%20a%20badge...)%0A%0ANo%20Sale%20version%3A%20">A “was” price or saving still shows</a></li>
@@ -115,7 +54,92 @@
         <p class="note">To see a shop's page as sent, switch No Sale off from the popup; open tabs change at once.</p>
       </section>
 
-      <section id="stand-in">
+      <section id="same-size" data-ext="same-size">
+        <h2>Same Size</h2>
+        <ul>
+          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BSame%20Size%5D%20Wrong%20size%20read&amp;body=Which%20product%20(its%20address)%3F%0A%0AWhat%20size%20did%20Same%20Size%20show%2C%20and%20what%20does%20the%20package%20say%3F%0A%0ASame%20Size%20version%3A%20">It read the wrong size</a></li>
+          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BSame%20Size%5D%20Said%20smaller%20by%20mistake&amp;body=Which%20product%20(its%20address)%3F%0A%0AWhat%20did%20the%20notice%20say%3F%0A%0ASame%20Size%20version%3A%20">It said smaller when it wasn't</a></li>
+          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BSame%20Size%5D%20No%20notice&amp;body=Which%20product%20page%20(its%20address)%3F%0A%0ASame%20Size%20version%3A%20">No line under the title</a></li>
+          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BSame%20Size%5D%20&amp;body=What%20happened%3F%0A%0AWhat%20did%20you%20expect%3F%0A%0ASame%20Size%20version%3A%20">Anything else</a></li>
+        </ul>
+      </section>
+
+      <section id="your-price" data-ext="your-price">
+        <h2>Your Price</h2>
+        <ul>
+          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BYour%20Price%5D%20Missed%20a%20notice&amp;body=Which%20page%20%28its%20address%2C%20without%20anything%20after%20a%20%3F%29%3F%0A%0AWhat%20did%20the%20shop%27s%20notice%20say%2C%20and%20where%20was%20it%3F%0A%0AYour%20Price%20version%3A%20">It missed a pricing notice</a></li>
+          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BYour%20Price%5D%20Notice%20by%20mistake&amp;body=Which%20page%20%28its%20address%29%3F%0A%0AWhat%20did%20Your%20Price%27s%20line%20or%20banner%20say%3F%0A%0AYour%20Price%20version%3A%20">It showed a notice on a page that doesn't give one</a></li>
+          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BYour%20Price%5D%20Signed-out%20price%20wrong&amp;body=Which%20product%20page%20%28its%20address%29%3F%0A%0AWhat%20did%20the%20line%20say%2C%20and%20what%20does%20the%20page%20show%20when%20you%27re%20signed%20out%3F%0A%0AYour%20Price%20version%3A%20">The signed-out price looks wrong</a></li>
+          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BYour%20Price%5D%20&amp;body=What%20happened%3F%0A%0AWhat%20did%20you%20expect%3F%0A%0AYour%20Price%20version%3A%20">Anything else</a></li>
+        </ul>
+        <p class="note">Don&#8217;t paste your order or account details into an issue: it is public. The page&#8217;s address and what the line said are enough.</p>
+      </section>
+
+      <section id="not-yours" data-ext="not-yours">
+        <h2>Not Yours</h2>
+        <ul>
+          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BNot%20Yours%5D%20Line%20on%20the%20wrong%20item&amp;body=Which%20page%20%28its%20address%29%3F%0A%0AWhat%20did%20the%20line%20say%2C%20and%20why%20is%20it%20wrong%20there%3F%0A%0ANot%20Yours%20version%3A%20">The line showed on something you can keep, or the wrong item</a></li>
+          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BNot%20Yours%5D%20No%20line&amp;body=Which%20store%20page%20%28its%20address%29%3F%0A%0ANot%20Yours%20version%3A%20">No line under a Buy button</a></li>
+          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BNot%20Yours%5D%20Copy%20link&amp;body=Which%20item%2C%20and%20where%20did%20the%20link%20go%3F%0A%0ANot%20Yours%20version%3A%20">A DRM-free link went nowhere useful</a></li>
+          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BNot%20Yours%5D%20&amp;body=What%20happened%3F%0A%0AWhat%20did%20you%20expect%3F%0A%0ANot%20Yours%20version%3A%20">Anything else</a></li>
+        </ul>
+      </section>
+
+      <section id="guest-pass" data-ext="guest-pass">
+        <h2>Guest Pass</h2>
+        <ul>
+          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BGuest%20Pass%5D%20Missed%20the%20guest%20option&amp;body=Which%20page%20%28its%20address%2C%20without%20anything%20after%20a%20%3F%29%3F%0A%0AWhere%20on%20the%20page%20was%20the%20guest%20option%2C%20and%20what%20did%20it%20say%3F%0A%0AGuest%20Pass%20version%3A%20">It missed a guest option</a></li>
+          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BGuest%20Pass%5D%20Sharing%20list%20wrong&amp;body=Which%20site%2C%20and%20which%20%E2%80%9CSign%20in%20with%E2%80%9D%20button%3F%0A%0AWhat%20did%20Guest%20Pass%20say%20it%20shares%2C%20and%20what%20did%20the%20provider%27s%20page%20say%3F%0A%0AGuest%20Pass%20version%3A%20">What a sign-in button shares looks wrong</a></li>
+          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BGuest%20Pass%5D%20Tag%20or%20untick%20wrong&amp;body=Which%20page%20%28its%20address%2C%20without%20anything%20after%20a%20%3F%29%3F%0A%0AWhich%20field%20or%20box%20did%20it%20tag%20or%20untick%2C%20and%20why%20is%20that%20wrong%3F%0A%0AGuest%20Pass%20version%3A%20">It tagged or unticked something it shouldn&#8217;t have</a></li>
+          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BGuest%20Pass%5D%20&amp;body=What%20happened%3F%0A%0AWhat%20did%20you%20expect%3F%0A%0AGuest%20Pass%20version%3A%20">Anything else</a></li>
+        </ul>
+        <p class="note">To leave a site alone right away, turn Guest Pass off for it from the popup.</p>
+      </section>
+
+      <section id="plainlink" data-ext="plainlink">
+        <h2>Plainlink</h2>
+        <ul>
+          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BPlainlink%5D%20A%20link%20broke&amp;body=On%20which%20site%3F%0A%0AWhich%20parameter%20did%20Plainlink%20remove%2C%20if%20you%20know%3F%0A%0AWhat%20went%20wrong%3F%0A%0APlainlink%20version%3A%20">A link broke after cleaning</a></li>
+          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BPlainlink%5D%20Tracking%20left%20in%20a%20link&amp;body=On%20which%20site%3F%0A%0AWhich%20parameter%20was%20left%3F%20(Just%20its%20name%2C%20not%20the%20whole%20link.)%0A%0APlainlink%20version%3A%20">Tracking was left in a link</a></li>
+          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BPlainlink%5D%20&amp;body=What%20happened%3F%0A%0AWhat%20did%20you%20expect%3F%0A%0APlainlink%20version%3A%20">Anything else</a></li>
+        </ul>
+        <p class="note">To keep a site working right away, turn Plainlink off for it from the popup.</p>
+      </section>
+
+      <section id="checkout-snitch" data-ext="checkout-snitch">
+        <h2>Checkout Snitch</h2>
+        <ul>
+          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BCheckout%20Snitch%5D%20Checkout%20stuck&amp;body=Which%20shop%20%28its%20address%2C%20without%20anything%20after%20a%20%3F%29%3F%0A%0AWhat%20stopped%20working%3F%20Did%20%22Allow%20this%20site%20to%20send%22%20fix%20it%3F%0A%0ACheckout%20Snitch%20version%3A%20">A checkout got stuck</a></li>
+          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BCheckout%20Snitch%5D%20Missed%20a%20network&amp;body=Which%20shop%20%28its%20address%29%3F%0A%0AWhich%20ad%20network%20do%20you%20think%20it%20missed%2C%20and%20how%20do%20you%20know%3F%0A%0ACheckout%20Snitch%20version%3A%20">It missed an ad network</a></li>
+          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BCheckout%20Snitch%5D%20Receipt%20wrong&amp;body=Which%20shop%20%28its%20address%29%3F%0A%0AWhat%20did%20the%20popup%27s%20receipt%20say%2C%20and%20what%20looks%20wrong%3F%0A%0ACheckout%20Snitch%20version%3A%20">A receipt looks wrong</a></li>
+          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BCheckout%20Snitch%5D%20&amp;body=What%20happened%3F%0A%0AWhat%20did%20you%20expect%3F%0A%0ACheckout%20Snitch%20version%3A%20">Anything else</a></li>
+        </ul>
+        <p class="note">Don&#8217;t paste your order, email or account details into an issue: it is public. The shop&#8217;s address and what the popup said are enough.</p>
+      </section>
+
+      <section id="not-sent-yet" data-ext="not-sent-yet">
+        <h2>Not Sent Yet</h2>
+        <ul>
+          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BNot%20Sent%20Yet%5D%20Form%20stuck&amp;body=Which%20site%3F%0A%0AWhat%20stopped%20working%3F%20Did%20pausing%20the%20site%20fix%20it%3F%0A%0ANot%20Sent%20Yet%20version%3A%20">A form or page stopped working</a></li>
+          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BNot%20Sent%20Yet%5D%20Missed%20a%20tracker&amp;body=Which%20site%3F%0A%0AWhich%20company%20got%20what%20you%20typed%2C%20and%20how%20do%20you%20know%3F%0A%0ANot%20Sent%20Yet%20version%3A%20">It missed a tracker</a></li>
+          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BNot%20Sent%20Yet%5D%20Held%20by%20mistake&amp;body=Which%20site%3F%0A%0AWhat%20did%20it%20say%20it%20held%2C%20and%20from%20whom%3F%0A%0ANot%20Sent%20Yet%20version%3A%20">It held something it shouldn&#8217;t have</a></li>
+          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BNot%20Sent%20Yet%5D%20&amp;body=What%20happened%3F%0A%0AWhat%20did%20you%20expect%3F%0A%0ANot%20Sent%20Yet%20version%3A%20">Anything else</a></li>
+        </ul>
+        <p class="note">Never put what you typed into an issue: it is public. To get a form working right away, pause the site from the popup.</p>
+      </section>
+
+      <section id="opt-out-receipts" data-ext="opt-out-receipts">
+        <h2>Opt-Out Receipts</h2>
+        <ul>
+          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BOpt-Out%20Receipts%5D%20Wrong%20verdict&amp;body=Which%20site%20%28just%20the%20address%20of%20its%20home%20page%29%3F%0A%0AWhat%20did%20Opt-Out%20Receipts%20say%2C%20and%20why%20do%20you%20think%20it%20is%20wrong%3F%0A%0AOpt-Out%20Receipts%20version%3A%20">It said a site didn&#8217;t listen, and it did (or the other way round)</a></li>
+          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BOpt-Out%20Receipts%5D%20No%20verdict&amp;body=Which%20site%3F%0A%0AWhat%20did%20the%20popup%20say%3F%0A%0AOpt-Out%20Receipts%20version%3A%20">No verdict on a site with a cookie banner</a></li>
+          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BOpt-Out%20Receipts%5D%20Site%20broke&amp;body=Which%20site%2C%20and%20what%20stopped%20working%3F%0A%0AOpt-Out%20Receipts%20version%3A%20">A site stopped working with the signal on</a></li>
+          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BOpt-Out%20Receipts%5D%20&amp;body=What%20happened%3F%0A%0AWhat%20did%20you%20expect%3F%0A%0AOpt-Out%20Receipts%20version%3A%20">Anything else</a></li>
+        </ul>
+        <p class="note">Don&#8217;t paste a whole receipt into an issue: it is public. The site&#8217;s address and what the popup said are enough.</p>
+      </section>
+
+      <section id="stand-in" data-ext="stand-in">
         <h2>Stand-In</h2>
         <ul>
           <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BStand-In%5D%20A%20detail%20was%20missed&amp;body=What%20kind%20of%20detail%20was%20missed%3F%20(A%20name%2C%20a%20town%2C%20an%20age...)%20Please%20describe%20it%2C%20don%27t%20paste%20the%20real%20one.%0A%0AOn%20which%20chat%3F%0A%0AStand-In%20version%3A%20">A personal detail was missed</a></li>
@@ -126,17 +150,7 @@
         <p class="note">Never paste the real details into an issue: it is public. To paste as copied right away, switch Stand-In off for that chat from the popup.</p>
       </section>
 
-      <section id="same-size">
-        <h2>Same Size</h2>
-        <ul>
-          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BSame%20Size%5D%20Wrong%20size%20read&amp;body=Which%20product%20(its%20address)%3F%0A%0AWhat%20size%20did%20Same%20Size%20show%2C%20and%20what%20does%20the%20package%20say%3F%0A%0ASame%20Size%20version%3A%20">It read the wrong size</a></li>
-          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BSame%20Size%5D%20Said%20smaller%20by%20mistake&amp;body=Which%20product%20(its%20address)%3F%0A%0AWhat%20did%20the%20notice%20say%3F%0A%0ASame%20Size%20version%3A%20">It said smaller when it wasn't</a></li>
-          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BSame%20Size%5D%20No%20notice&amp;body=Which%20product%20page%20(its%20address)%3F%0A%0ASame%20Size%20version%3A%20">No line under the title</a></li>
-          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BSame%20Size%5D%20&amp;body=What%20happened%3F%0A%0AWhat%20did%20you%20expect%3F%0A%0ASame%20Size%20version%3A%20">Anything else</a></li>
-        </ul>
-      </section>
-
-      <section id="pen-name">
+      <section id="pen-name" data-ext="pen-name">
         <h2>Pen Name</h2>
         <ul>
           <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BPen%20Name%5D%20A%20habit%20was%20missed&amp;body=What%20kind%20of%20habit%20or%20detail%20was%20missed%3F%20Please%20describe%20it%20with%20a%20made-up%20example%2C%20not%20your%20real%20post.%0A%0APen%20Name%20version%3A%20">A habit or detail was missed</a></li>
@@ -144,56 +158,24 @@
           <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BPen%20Name%5D%20Panel%20did%20not%20open&amp;body=On%20which%20site%3F%0A%0AHow%20did%20you%20open%20it%3A%20the%20toolbar%20button%2C%20the%20right-click%20menu%20or%20the%20shortcut%3F%0A%0APen%20Name%20version%3A%20">The panel didn&#8217;t open, or a fix didn&#8217;t go in</a></li>
           <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BPen%20Name%5D%20&amp;body=What%20happened%3F%0A%0AWhat%20did%20you%20expect%3F%0A%0APen%20Name%20version%3A%20">Anything else</a></li>
         </ul>
-        <p class="note">Never paste your real post into an issue: it is public, and it would undo the point. Pen Name&#8217;s privacy page is <a href="pen-name/privacy.html">here</a>.</p>
-      </section>
-
-      <section id="not-yours">
-        <h2>Not Yours</h2>
-        <ul>
-          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BNot%20Yours%5D%20Line%20on%20the%20wrong%20item&amp;body=Which%20page%20%28its%20address%29%3F%0A%0AWhat%20did%20the%20line%20say%2C%20and%20why%20is%20it%20wrong%20there%3F%0A%0ANot%20Yours%20version%3A%20">The line showed on something you can keep, or the wrong item</a></li>
-          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BNot%20Yours%5D%20No%20line&amp;body=Which%20store%20page%20%28its%20address%29%3F%0A%0ANot%20Yours%20version%3A%20">No line under a Buy button</a></li>
-          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BNot%20Yours%5D%20Copy%20link&amp;body=Which%20item%2C%20and%20where%20did%20the%20link%20go%3F%0A%0ANot%20Yours%20version%3A%20">A DRM-free link went nowhere useful</a></li>
-          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BNot%20Yours%5D%20&amp;body=What%20happened%3F%0A%0AWhat%20did%20you%20expect%3F%0A%0ANot%20Yours%20version%3A%20">Anything else</a></li>
-        </ul>
-        <p class="note">Not Yours&#8217;s privacy page is <a href="not-yours/privacy.html">here</a>.</p>
-      </section>
-
-      <section id="opt-out-receipts">
-        <h2>Opt-Out Receipts</h2>
-        <ul>
-          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BOpt-Out%20Receipts%5D%20Wrong%20verdict&amp;body=Which%20site%20%28just%20the%20address%20of%20its%20home%20page%29%3F%0A%0AWhat%20did%20Opt-Out%20Receipts%20say%2C%20and%20why%20do%20you%20think%20it%20is%20wrong%3F%0A%0AOpt-Out%20Receipts%20version%3A%20">It said a site didn&#8217;t listen, and it did (or the other way round)</a></li>
-          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BOpt-Out%20Receipts%5D%20No%20verdict&amp;body=Which%20site%3F%0A%0AWhat%20did%20the%20popup%20say%3F%0A%0AOpt-Out%20Receipts%20version%3A%20">No verdict on a site with a cookie banner</a></li>
-          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BOpt-Out%20Receipts%5D%20Site%20broke&amp;body=Which%20site%2C%20and%20what%20stopped%20working%3F%0A%0AOpt-Out%20Receipts%20version%3A%20">A site stopped working with the signal on</a></li>
-          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BOpt-Out%20Receipts%5D%20&amp;body=What%20happened%3F%0A%0AWhat%20did%20you%20expect%3F%0A%0AOpt-Out%20Receipts%20version%3A%20">Anything else</a></li>
-        </ul>
-        <p class="note">Don&#8217;t paste a whole receipt into an issue: it is public. The site&#8217;s address and what the popup said are enough. Opt-Out Receipts&#8217;s privacy page is <a href="opt-out-receipts/privacy.html">here</a>.</p>
-      </section>
-
-      <section id="your-price">
-        <h2>Your Price</h2>
-        <ul>
-          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BYour%20Price%5D%20Missed%20a%20notice&amp;body=Which%20page%20%28its%20address%2C%20without%20anything%20after%20a%20%3F%29%3F%0A%0AWhat%20did%20the%20shop%27s%20notice%20say%2C%20and%20where%20was%20it%3F%0A%0AYour%20Price%20version%3A%20">It missed a pricing notice</a></li>
-          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BYour%20Price%5D%20Notice%20by%20mistake&amp;body=Which%20page%20%28its%20address%29%3F%0A%0AWhat%20did%20Your%20Price%27s%20line%20or%20banner%20say%3F%0A%0AYour%20Price%20version%3A%20">It showed a notice on a page that doesn't give one</a></li>
-          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BYour%20Price%5D%20Signed-out%20price%20wrong&amp;body=Which%20product%20page%20%28its%20address%29%3F%0A%0AWhat%20did%20the%20line%20say%2C%20and%20what%20does%20the%20page%20show%20when%20you%27re%20signed%20out%3F%0A%0AYour%20Price%20version%3A%20">The signed-out price looks wrong</a></li>
-          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BYour%20Price%5D%20&amp;body=What%20happened%3F%0A%0AWhat%20did%20you%20expect%3F%0A%0AYour%20Price%20version%3A%20">Anything else</a></li>
-        </ul>
-        <p class="note">Don&#8217;t paste your order or account details into an issue: it is public. The page&#8217;s address and what the line said are enough. Your Price&#8217;s privacy page is <a href="your-price/privacy.html">here</a>.</p>
-      </section>
-
-      <section id="checkout-snitch">
-        <h2>Checkout Snitch</h2>
-        <ul>
-          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BCheckout%20Snitch%5D%20Checkout%20stuck&amp;body=Which%20shop%20%28its%20address%2C%20without%20anything%20after%20a%20%3F%29%3F%0A%0AWhat%20stopped%20working%3F%20Did%20%22Allow%20this%20site%20to%20send%22%20fix%20it%3F%0A%0ACheckout%20Snitch%20version%3A%20">A checkout got stuck</a></li>
-          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BCheckout%20Snitch%5D%20Missed%20a%20network&amp;body=Which%20shop%20%28its%20address%29%3F%0A%0AWhich%20ad%20network%20do%20you%20think%20it%20missed%2C%20and%20how%20do%20you%20know%3F%0A%0ACheckout%20Snitch%20version%3A%20">It missed an ad network</a></li>
-          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BCheckout%20Snitch%5D%20Receipt%20wrong&amp;body=Which%20shop%20%28its%20address%29%3F%0A%0AWhat%20did%20the%20popup%27s%20receipt%20say%2C%20and%20what%20looks%20wrong%3F%0A%0ACheckout%20Snitch%20version%3A%20">A receipt looks wrong</a></li>
-          <li><a href="https://github.com/NickHarder/plot-armor-site/issues/new?title=%5BCheckout%20Snitch%5D%20&amp;body=What%20happened%3F%0A%0AWhat%20did%20you%20expect%3F%0A%0ACheckout%20Snitch%20version%3A%20">Anything else</a></li>
-        </ul>
-        <p class="note">Don&#8217;t paste your order, email or account details into an issue: it is public. The shop&#8217;s address and what the popup said are enough. Checkout Snitch&#8217;s privacy page is <a href="checkout-snitch/privacy.html">here</a>.</p>
+        <p class="note">Never paste your real post into an issue: it is public, and it would undo the point.</p>
       </section>
 
       <h2>Privacy</h2>
-      <p>A GitHub issue is public, and needs a GitHub account to submit. Each extension's privacy
-        page is linked from its popup; Plot Armor's is also <a href="privacy.html">here</a>.</p>
+      <p>What each extension reads, keeps and sends:
+        <a href="privacy.html">Plot Armor</a>,
+        <a href="plot-armor-images/privacy.html">Plot Armor Images</a>,
+        <a href="no-sale/privacy.html">No Sale</a>,
+        <a href="same-size/privacy.html">Same Size</a>,
+        <a href="your-price/privacy.html">Your Price</a>,
+        <a href="not-yours/privacy.html">Not Yours</a>,
+        <a href="guest-pass/privacy.html">Guest Pass</a>,
+        <a href="plainlink/privacy.html">Plainlink</a>,
+        <a href="checkout-snitch/privacy.html">Checkout Snitch</a>,
+        <a href="not-sent-yet/privacy.html">Not Sent Yet</a>,
+        <a href="opt-out-receipts/privacy.html">Opt-Out Receipts</a>,
+        <a href="stand-in/privacy.html">Stand-In</a>,
+        <a href="pen-name/privacy.html">Pen Name</a>.</p>
     </main>
   </body>
 </html>
