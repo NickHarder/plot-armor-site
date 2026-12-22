@@ -21,8 +21,11 @@
       <p>The address of each page you open, as it loads, so it can remove tracking parameters
         (such as <code>utm_source</code> or <code>fbclid</code>) before the request leaves your
         browser. It reads the links on a page to skip redirect wrappers, drop click beacons and mark
-        links that pay the writer a commission. It reads text only when you copy it: to clean the
+        links that pay the writer a commission. It reads text when you copy it: to clean the
         links in it if you ask, and to put back what you selected when a page adds a line of its own.
+        In reports to Google Analytics, Google Ads, Meta Pixel, Microsoft Advertising and Yandex
+        Metrica, it cuts the page's address down to the site's name. On public link scanners such as urlscan.io, it reads what you
+        paste or drop, to ask you first when it holds a link that works like a password.
         Addresses and text are not kept.</p>
 
       <h2>What it keeps, in your browser only</h2>
@@ -30,6 +33,8 @@
         <li><strong>What was removed on each tab</strong> (the site and the parameter names, at most
           the last 20), so the popup can show you. Kept in the browser's session storage until the
           tab or the browser closes.</li>
+        <li><strong>In which of those trackers' reports the address was shortened</strong>, on each tab, so the
+          popup can show you. Kept until the tab or the browser closes.</li>
         <li><strong>A site that would not load without its tracker</strong>, and the tab it was open
           in, so that page can load. Kept until the tab or the browser closes.</li>
         <li><strong>Your choices:</strong> the sites you turned off, the parameters you keep on a
@@ -45,13 +50,13 @@
       <h2>What it sends</h2>
       <p>Nothing. Plainlink makes no network requests of its own; every rule ships inside the
         extension, and its build fails if its code holds any way to reach the network. Your data is
-        never transmitted, sold, or used for anything but cleaning your links.</p>
+        never transmitted, sold, or used for anything but what is described here.</p>
 
       <h2>Why every site</h2>
       <p>Chrome warns that the extension can "read and change all your data on all websites".
         Tracking parameters and redirect wrappers turn up on links to any site, and no shorter list
-        of sites can know where a link leads. Plainlink uses that access only to clean addresses and
-        links, inside your browser. You can turn it off for any site from the popup.</p>
+        of sites can know where a link leads. Plainlink uses that access only for what is described
+        above, inside your browser. You can turn it off for any site from the popup.</p>
 
       <h2>Contact</h2>
       <p>Questions about this policy, or a problem to report: the
