@@ -16,9 +16,8 @@ must not change.
 - `support.html`: "Report a problem", one section for each extension (`#no-sale` and so on). Its
   links open prefilled GitHub issues here (Plot Armor's spoiler reports go to plot-armor-packs).
 - `page.css`: the style of the support and privacy pages.
-- `index.html` and `family/`: a copy of Nick's picks, built in
-  [Nick-s-extensions](https://github.com/NickHarder/Nick-s-extensions). It becomes a redirect once
-  that site is live.
+- `index.html`: sends visitors to Nick's picks, which lives in
+  [Nick-s-extensions](https://github.com/NickHarder/Nick-s-extensions).
 - `node tools/check.mjs`: fails on a broken link or a missing privacy page. CI runs it.
 
 The private Plot Armor repository's daily workflow builds, signs and pushes `daily.json` and
